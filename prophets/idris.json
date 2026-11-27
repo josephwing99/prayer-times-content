@@ -1,0 +1,41 @@
+{
+ "id": "idris",
+ "version": 1,
+ "name": "Idris",
+ "arabic": "إِدْرِيس",
+ "epithet": "A man of truth, raised to a high station",
+ "sections": [
+  {
+   "heading": "Who he was",
+   "paragraphs": [
+    "Idris is mentioned twice in the Qur'an. Allah describes him as a man of truth and a prophet, and says: \"We raised him to a high station.\"",
+    "He is also named among those who were patient and whom Allah admitted into His mercy, for they were among the righteous."
+   ]
+  },
+  {
+   "heading": "What we know",
+   "paragraphs": [
+    "The Qur'an gives few details about his life. Many scholars place him between Adam and Nuh. Stories about him beyond the Qur'an and authentic hadith should be treated with caution."
+   ]
+  },
+  {
+   "heading": "Lessons",
+   "paragraphs": [
+    "Truthfulness and patience are what raise a person in rank with Allah, more than fame or the length of the story told about them."
+   ]
+  }
+ ],
+ "quran": [
+  [
+   19,
+   56,
+   57
+  ],
+  [
+   21,
+   85,
+   86
+  ]
+ ],
+ "note": "Written from the Qur'an's account. Ayah references can be read in the Quran tab."
+}
